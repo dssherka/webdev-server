@@ -103,5 +103,19 @@
     "section": "S101",
     "lastActivity": "2026-11-01",
     "totalActivity": "99:00:00"
+  },
+  {
+    "_id": "1000",
+    "username": "nick_fury",
+    "password": "fury123",
+    "firstName": "Nick",
+    "lastName": "Fury",
+    "email": "nick@shield.gov",
+    "dob": "1951-12-21",
+    "role": "ADMIN",
+    "loginId": "001234000S",
+    "section": "S101",
+    "lastActivity": "2026-11-30",
+    "totalActivity": "12:00:00"
   }
 ]
